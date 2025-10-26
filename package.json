@@ -1,0 +1,11 @@
+{
+  "name": "directus-timeweb",
+  "private": true,
+  "engines": { "node": ">=18" },
+  "scripts": {
+    "start": "directus start"
+  },
+  "dependencies": {
+    "directus": "^10.12.0"
+  }
+}
